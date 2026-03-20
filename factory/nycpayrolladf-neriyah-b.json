@@ -1,0 +1,9 @@
+{
+	"name": "nycpayrolladf-neriyah-b",
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "f58ee0bc-9d68-408b-a530-2f0d1719d4e9",
+		"tenantId": "f958e84a-92b8-439f-a62d-4f45996b6d07"
+	}
+}
